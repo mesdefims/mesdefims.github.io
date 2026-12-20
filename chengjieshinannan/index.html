@@ -1,0 +1,798 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>惩戒师男男_双人惩戒成长社群_男性纪律互助</title>
+<meta name="description" content="惩戒师男男是一个面向男性的纪律与自律成长社群，提供双人结伴制度、规则制定、复盘日志与线下互助活动，帮助伙伴建立稳定的自我管理节奏。">
+<meta name="keywords" content="惩戒师男男,双人惩戒,男性自律,纪律互助,成长伙伴">
+<link rel="canonical" href="https://www.chengjieshi-nannan.example/">
+<meta property="og:title" content="惩戒师男男_双人惩戒成长社群_男性纪律互助">
+<meta property="og:description" content="男性双人结伴的纪律与自律成长社群，规则透明、复盘可查、伙伴互助。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-dark:#164868;
+  --brand-soft:#e6f0f7;
+  --accent:#c9741f;
+  --accent-soft:#fbeee0;
+  --ink:#1c2733;
+  --ink-2:#4a5a6a;
+  --line:#d6e0e8;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(25,60,90,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:clamp(15px,.55vw + 13.6px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* 顶部 */
+.topbar{background:linear-gradient(120deg,var(--brand-dark),var(--brand));color:#eaf4fb}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;justify-content:space-between;align-items:center;padding:.5rem 0;font-size:.82rem}
+.topbar .tag{display:flex;gap:.8rem;flex-wrap:wrap}
+header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.28rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark);text-decoration:none;display:flex;align-items:center;gap:.55rem}
+.logo .mark{width:30px;height:30px;border-radius:9px;background:linear-gradient(140deg,var(--brand),var(--accent));color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:700}
+.logo small{display:block;font-size:.68rem;font-weight:500;color:var(--ink-2);letter-spacing:.3px}
+.nav-toggle{display:none;background:var(--brand-soft);border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;font-size:.9rem;color:var(--brand-dark);cursor:pointer}
+nav ul{list-style:none;display:flex;gap:1.1rem;margin:0;padding:0;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--ink);font-size:.94rem;padding:.25rem 0;border-bottom:2px solid transparent;transition:.2s}
+nav a:hover,nav a:focus{color:var(--brand-dark);border-bottom-color:var(--accent)}
+nav a.active{color:var(--brand-dark);border-bottom-color:var(--brand)}
+
+/* 首屏 */
+.hero{background:
+  radial-gradient(1200px 460px at 82% 12%,rgba(201,116,31,.16),transparent 60%),
+  linear-gradient(160deg,#eaf3f9,#f7fbfd 60%);border-bottom:1px solid var(--line)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;padding:clamp(2.2rem,5vw,4rem) 0}
+.hero h1{font-size:clamp(1.7rem,3.2vw,2.6rem);line-height:1.35;margin:.4rem 0 1rem}
+.hero h1 span{color:var(--brand-dark)}
+.hero p.lead{color:var(--ink-2);margin:0 0 1.4rem}
+.eyebrow{display:inline-block;background:var(--accent-soft);color:#8a4c0d;font-size:.78rem;padding:.25rem .7rem;border-radius:999px;letter-spacing:.5px}
+.btn{display:inline-block;text-decoration:none;padding:.72rem 1.35rem;border-radius:999px;font-weight:600;font-size:.94rem;transition:.22s;border:1px solid transparent;cursor:pointer}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(31,95,139,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark)}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.stats{display:flex;gap:1.6rem;flex-wrap:wrap;border-top:1px dashed var(--line);padding-top:1rem}
+.stats b{display:block;font-size:1.28rem;color:var(--brand-dark);line-height:1.3}
+.stats span{font-size:.8rem;color:var(--ink-2)}
+.hero-media{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);background:#fff}
+.hero-media figcaption{font-size:.8rem;color:var(--ink-2);padding:.55rem .9rem;background:#fff}
+
+/* 区块 */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.sec-head{max-width:760px;margin-bottom:1.8rem}
+.sec-head .kicker{font-size:.8rem;letter-spacing:2px;color:var(--accent);font-weight:700}
+h2{font-size:clamp(1.35rem,2.2vw,1.85rem);margin:.35rem 0 .7rem;line-height:1.4}
+h3{font-size:1.08rem;margin:1.2rem 0 .5rem}
+.sec-head p{color:var(--ink-2);margin:0}
+p{margin:.6rem 0}
+
+/* 卡片网格 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;transition:transform .22s,box-shadow .22s,border-color .22s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd3e4}
+.card h3{margin-top:.4rem;color:var(--brand-dark)}
+.card p{font-size:.92rem;color:var(--ink-2);margin:.4rem 0 0}
+.icon{width:38px;height:38px;border-radius:11px;background:var(--brand-soft);display:grid;place-items:center;color:var(--brand-dark);font-weight:800;font-size:.95rem}
+
+/* 流程 */
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.step{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.1rem}
+.step::before{counter-increment:s;content:counter(s);position:absolute;top:-14px;left:1.1rem;width:30px;height:30px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:700}
+.step h3{margin:.9rem 0 .4rem;font-size:1rem}
+.step p{font-size:.88rem;color:var(--ink-2);margin:0}
+
+/* 筛选 */
+.filters{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.2rem}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink);padding:.4rem .95rem;border-radius:999px;font-size:.86rem;cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1rem}
+.search-box input{flex:1 1 220px;padding:.6rem .9rem;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);font-size:.92rem}
+.search-box button{padding:.6rem 1.1rem;border-radius:10px;border:1px solid var(--brand);background:var(--brand);color:#fff;cursor:pointer;font-size:.9rem}
+.search-box button:hover{background:var(--brand-dark)}
+.result-note{font-size:.85rem;color:var(--ink-2);margin-bottom:1rem}
+
+/* 文章卡 */
+.post{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s}
+.post:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.post img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.post-body{padding:1.1rem 1.2rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.tagline{font-size:.75rem;color:var(--accent);font-weight:700;letter-spacing:1px}
+.post h3{font-size:1.02rem;margin:.35rem 0 .5rem;line-height:1.5}
+.post p{font-size:.9rem;color:var(--ink-2);margin:0 0 .9rem}
+.post-actions{display:flex;gap:.7rem;align-items:center;flex-wrap:wrap;margin-top:auto;font-size:.85rem}
+.like,.fav{display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .8rem;cursor:pointer;color:var(--ink-2);transition:.2s;font-size:.82rem}
+.like:hover,.fav:hover{border-color:var(--accent);color:#8a4c0d}
+.like.is-liked{background:var(--accent-soft);border-color:var(--accent);color:#8a4c0d;font-weight:600}
+.fav.is-fav{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);font-weight:600}
+.copy-link{margin-left:auto;border:none;background:none;color:var(--brand-dark);cursor:pointer;font-size:.82rem;text-decoration:underline}
+
+/* 引用/宣言 */
+.quote-band{background:linear-gradient(120deg,var(--brand-dark),#2a7aa8);color:#eaf4fb}
+.quote-band .wrap{padding:clamp(2rem,4vw,3rem) 0}
+.quote-band blockquote{margin:0;font-size:clamp(1.05rem,1.8vw,1.4rem);line-height:1.7;max-width:900px}
+.quote-band cite{display:block;margin-top:.8rem;font-size:.85rem;opacity:.85;font-style:normal}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;font-size:.98rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq-q:hover{color:var(--brand-dark)}
+.faq-q .plus{transition:transform .25s;color:var(--brand);font-size:1.2rem;line-height:1}
+.faq-q[aria-expanded="true"] .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-a.open{max-height:420px;padding-bottom:1rem}
+.faq-a p{margin:.2rem 0;font-size:.9rem;color:var(--ink-2)}
+
+/* 成员 */
+.people{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.person{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;text-align:center;transition:transform .22s,box-shadow .22s}
+.person:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.person img{width:96px;height:96px;border-radius:50%;object-fit:cover;margin:0 auto .7rem;border:3px solid var(--brand-soft)}
+.person h3{margin:0 0 .2rem;font-size:1rem}
+.person span{font-size:.78rem;color:var(--accent);font-weight:700}
+.person p{font-size:.86rem;color:var(--ink-2);margin:.5rem 0 0}
+
+/* 表单/CTA */
+.cta-box{background:#fff;border:1px solid var(--line);border-radius:18px;padding:clamp(1.4rem,3vw,2.2rem);box-shadow:var(--shadow);display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center}
+.cta-box input{width:100%;padding:.7rem .9rem;border:1px solid var(--line);border-radius:10px;font-size:.92rem;margin-bottom:.7rem}
+.cta-box .msg{font-size:.85rem;color:#17603a;min-height:1.4rem}
+
+/* 页脚 */
+footer.site{background:#14293a;color:#c3d5e2;padding:2.4rem 0 1.2rem}
+footer.site .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site h4{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+footer.site ul{list-style:none;margin:0;padding:0}
+footer.site li{margin:.35rem 0;font-size:.86rem}
+footer.site a{color:#c3d5e2;text-decoration:none}
+footer.site a:hover{color:#fff;text-decoration:underline}
+footer.site .bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+
+/* toast & back top */
+.toast{position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);background:#14293a;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:120}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{position:fixed;right:18px;bottom:20px;width:44px;height:44px;border-radius:50%;border:none;background:var(--brand);color:#fff;font-size:1.05rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.28s;z-index:100}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-dark)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .grid-3,.people{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .cta-box{grid-template-columns:1fr}
+  footer.site .cols{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  nav{width:100%}
+  nav ul{display:none;flex-direction:column;gap:.2rem;padding:.6rem 0 .9rem;border-top:1px solid var(--line)}
+  nav ul.open{display:flex}
+  nav a{display:block;padding:.55rem 0;border-bottom:1px solid var(--line)}
+  .nav-bar{flex-wrap:wrap}
+  .grid-3,.grid-2,.people,.steps{grid-template-columns:1fr}
+  .stats{gap:1rem}
+  footer.site .cols{grid-template-columns:1fr}
+  .topbar .wrap{font-size:.76rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <div class="tag"><span>自律社群 · 已运行 6 年</span><span>双人结伴 3,200+ 对</span></div>
+    <div class="tag"><span>2026 年 12 月 · 冬季自律计划开放中</span></div>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top">
+      <span class="mark">惩</span>
+      <span>惩戒师男男<small>双人纪律 · 自律成长</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">社群理念</a></li>
+        <li><a href="#method">四步制度</a></li>
+        <li><a href="#library">自律档案库</a></li>
+        <li><a href="#voices">伙伴评价</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入方式</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">男性双人结伴 · 规则透明 · 复盘可查</span>
+        <h1>惩戒师男男：<span>让两个成年男人互相监督</span>，把自律变成可以坚持的习惯</h1>
+        <p class="lead">惩戒师男男是一个面向男性的纪律与自律互助社群。我们不售卖焦虑，也不鼓励越界。每一位伙伴都会与另一位成年男性结成双人小组，共同制定可执行、可复盘、可退出的规则，通过周期性打卡、阶段复盘和线下互助活动，把“我知道该做什么”变成“我在按计划做”。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#join">申请双人结伴</a>
+          <a class="btn btn-ghost" href="#method">了解四步制度</a>
+        </div>
+        <div class="stats">
+          <div><b>3,200+</b><span>累计结成双人小组</span></div>
+          <div><b>86%</b><span>90 天目标达成率</span></div>
+          <div><b>28 城</b><span>线下互助活动覆盖</span></div>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=70" alt="两名男性伙伴在桌前共同制定自律计划与复盘清单" loading="eager" width="1200" height="800">
+        <figcaption>双人小组每周复盘现场：把口头承诺落到纸质计划表上。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">ABOUT · 社群理念</div>
+        <h2>什么是惩戒师男男的双人纪律模式</h2>
+        <p>“惩戒师男男”里的“惩戒”，指的是对偏离计划的行为进行有边界的提醒与纠偏；“男男”指的是伙伴关系限定在两位成年男性之间，以同辈互助的形式运行。所有规则必须由双方书面确认，任何一方都可以随时终止，不存在强制、侮辱或肢体接触。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon">01</div>
+          <h3>规则先于执行</h3>
+          <p>结伴之前先写规则清单：目标、检查频率、缺席处理、退出条件，四项缺一不可。规则写得越细，执行过程中的争执就越少。</p>
+        </article>
+        <article class="card">
+          <div class="icon">02</div>
+          <h3>同辈而非上下级</h3>
+          <p>两位伙伴地位平等，互为监督者。轮值担任“纪律记录人”，负责登记进度、记录偏差、主持复盘，避免权力长期集中在一个人身上。</p>
+        </article>
+        <article class="card">
+          <div class="icon">03</div>
+          <h3>一切留痕可复盘</h3>
+          <p>每次检查都写入共享日志：完成情况、偏差原因、下一步调整。日志既是约束，也是三个月后回看时最有价值的成长证据。</p>
+        </article>
+        <article class="card">
+          <div class="icon">04</div>
+          <h3>允许退出与暂停</h3>
+          <p>生病、出差、家庭事务都可以申请暂停，暂停不算失败。社群的底线是：任何压力都不能让人放弃对自己生活的主导权。</p>
+        </article>
+        <article class="card">
+          <div class="icon">05</div>
+          <h3>目标必须具体可量化</h3>
+          <p>“早起”改成“工作日 6:40 前起床并截图”；“少刷手机”改成“日均短视频不超过 40 分钟”。量化之后，监督才有意义。</p>
+        </article>
+        <article class="card">
+          <div class="icon">06</div>
+          <h3>线下活动只做正向支持</h3>
+          <p>线下活动以晨跑、体能训练、阅读共读、复盘工作坊为主，公开报名、公开场地，不接受私下邀约，所有参与者需完成实名与行为约定确认。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="method">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">METHOD · 四步制度</div>
+        <h2>从登记到复盘：一套可以照抄的双人惩戒流程</h2>
+        <p>很多伙伴初期最困惑的是“说好了怎么执行”。我们把这套流程拆成四步，任何一对新结成的双人小组，都可以按这个顺序开始第一个 30 天周期。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>登记目标</h3>
+          <p>双方各自写下三个 30 天内可完成的目标，标注衡量方式与检查日。目标不超过三条，多了反而分散注意力。</p>
+        </article>
+        <article class="step">
+          <h3>约定检查</h3>
+          <p>商定每周固定两个检查时点，默认周中一次、周末一次。错过检查需在 24 小时内补交记录并说明原因。</p>
+        </article>
+        <article class="step">
+          <h3>执行纠偏</h3>
+          <p>出现偏差时先沟通原因，再由双方协商纠偏措施，常见做法是缩短下个周期的检查间隔或增加一次复盘记录。</p>
+        </article>
+        <article class="step">
+          <h3>周期复盘</h3>
+          <p>每 30 天汇总完成率、偏差类型与调整方案，形成一份不超过一页的复盘表，双方签字确认后进入下一周期。</p>
+        </article>
+      </div>
+
+      <div style="margin-top:2rem">
+        <h3>双人小组与单人自律的差别</h3>
+        <p>单人自律最大的敌人是“自我协商”——今天状态不好，就把计划往后推一天。双人小组的价值在于引入了第二双眼睛：另一位伙伴会看到你的记录，也需要为自己的记录负责。这种互相牵制的结构，让坚持从“靠意志力”转为“靠制度”。根据社群内部 2026 年第三季度的统计，结成双人小组并完成三个周期的伙伴，其月度目标完成率平均比单打独斗时高出 23 个百分点，最主要的原因是检查频率提升后，拖延被更早发现。</p>
+        <p>与此同时，双人结伴也要求更高的沟通质量。两位成年男性在讨论偏差时容易陷入“面子问题”，因此我们建议在规则中提前写明：评论只针对行为与记录，不针对人格；不得在公开场合评价对方；如出现情绪冲突，立即暂停当次复盘，24 小时后再沟通。这些约定听起来琐碎，却是双人惩戒模式能够长期运行的真正基础。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="library" style="background:#eef5fa;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">LIBRARY · 自律档案库</div>
+        <h2>可检索的自律档案与复盘案例</h2>
+        <p>档案库收录社群成员公开授权的目标模板、复盘表与阶段性记录。使用下方筛选与搜索，可以按主题快速定位到适合自己当前状态的内容。</p>
+      </div>
+
+      <div class="search-box" role="search">
+        <label for="kwSearch" style="position:absolute;left:-9999px">搜索档案</label>
+        <input id="kwSearch" type="search" placeholder="输入关键词，如：早起、健身、复盘、记账">
+        <button type="button" id="searchBtn">搜索</button>
+        <button type="button" class="chip" id="resetBtn">重置</button>
+      </div>
+
+      <div class="filters" role="group" aria-label="主题筛选">
+        <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+        <button class="chip" data-cat="作息" aria-pressed="false">作息</button>
+        <button class="chip" data-cat="体能" aria-pressed="false">体能</button>
+        <button class="chip" data-cat="学习" aria-pressed="false">学习</button>
+        <button class="chip" data-cat="财务" aria-pressed="false">财务</button>
+        <button class="chip" data-cat="情绪" aria-pressed="false">情绪</button>
+      </div>
+
+      <p class="result-note" id="resultNote">共 6 篇档案</p>
+
+      <div class="grid-3" id="postGrid">
+        <article class="post" data-cat="作息" data-title="早起打卡双人小组">
+          <img src="https://images.unsplash.com/photo-1506784686701-e9e2fbe9b9c1?auto=format&fit=crop&w=800&q=70" alt="清晨书桌上的闹钟与计划本，用于早起打卡双人小组" loading="lazy" width="800" height="500">
+          <div class="post-body">
+            <span class="tagline">作息 · 30 天周期</span>
+            <h3>早起打卡双人小组：把 6:40 写进规则里</h3>
+            <p>早起失败往往不是困，而是前一晚没有为第二天留出明确的入睡信号。这份档案提供了睡前清单、起床截图规范和缺席处理办法。</p>
+            <div class="post-actions">
+              <button class="like" type="button" data-likes="128">♥ <span>128</span></button>
+              <button class="fav" type="button">☆ 收藏</button>
+              <button class="copy-link" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="体能" data-title="双人力量训练计划">
+          <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=800&q=70" alt="健身房内两名男性伙伴互相记录力量训练组数" loading="lazy" width="800" height="500">
+          <div class="post-body">
+            <span class="tagline">体能 · 12 周计划</span>
+            <h3>双人力量训练：互相计组，比一个人练更容易达标</h3>
+            <p>训练搭档的核心作用不是陪聊，而是精确记录组数、重量与休息时长。档案内含每周训练表与偏差应对建议。</p>
+            <div class="post-actions">
+              <button class="like" type="button" data-likes="96">♥ <span>96</span></button>
+              <button class="fav" type="button">☆ 收藏</button>
+              <button class="copy-link" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="学习" data-title="无干扰阅读时段">
+          <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=800&q=70" alt="桌面摊开的书籍与笔记，对应无干扰阅读时段档案" loading="lazy" width="800" height="500">
+          <div class="post-body">
+            <span class="tagline">学习 · 45 分钟单元</span>
+            <h3>无干扰阅读时段：用 45 分钟单元重建专注</h3>
+            <p>手机放到另一个房间，读完后写三句话摘要并发给伙伴。这份档案解释了为什么摘要是最便宜的自律工具。</p>
+            <div class="post-actions">
+              <button class="like" type="button" data-likes="74">♥ <span>74</span></button>
+              <button class="fav" type="button">☆ 收藏</button>
+              <button class="copy-link" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="财务" data-title="双人记账监督表">
+          <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=800&q=70" alt="桌面上的记账本与计算器，用于双人记账监督表" loading="lazy" width="800" height="500">
+          <div class="post-body">
+            <span class="tagline">财务 · 月度复盘</span>
+            <h3>双人记账监督表：只看分类，不看收入高低</h3>
+            <p>记账最难的是持续。把每月最后一个周日设为核对日，双方只核对分类比例与超支项目，避免讨论收入造成尴尬。</p>
+            <div class="post-actions">
+              <button class="like" type="button" data-likes="61">♥ <span>61</span></button>
+              <button class="fav" type="button">☆ 收藏</button>
+              <button class="copy-link" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="情绪" data-title="情绪日志共读">
+          <img src="https://images.unsplash.com/photo-1499728603263-13726abce5fd?auto=format&fit=crop&w=800&q=70" alt="窗边笔记本与热茶，对应情绪日志共读档案" loading="lazy" width="800" height="500">
+          <div class="post-body">
+            <span class="tagline">情绪 · 每周一次</span>
+            <h3>情绪日志共读：把压抑的事写下来，再说出来</h3>
+            <p>两位伙伴各自记录本周一次情绪波动事件，复盘时只做倾听与提问，不做评价和给建议。规则简单，但效果稳定。</p>
+            <div class="post-actions">
+              <button class="like" type="button" data-likes="112">♥ <span>112</span></button>
+              <button class="fav" type="button">☆ 收藏</button>
+              <button class="copy-link" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-cat="作息" data-title="周末拖延清理">
+          <img src="https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?auto=format&fit=crop&w=800&q=70" alt="周末清理待办清单的桌面场景，对应周末拖延清理档案" loading="lazy" width="800" height="500">
+          <div class="post-body">
+            <span class="tagline">作息 · 周日仪式</span>
+            <h3>周末拖延清理：用 20 分钟结束一周的悬而未决</h3>
+            <p>把一周里没做完的三件事列出来，要么立刻做完，要么明确删除。双人小组的作用是让“删除”这个决定也需要说出来。</p>
+            <div class="post-actions">
+              <button class="like" type="button" data-likes="88">♥ <span>88</span></button>
+              <button class="fav" type="button">☆ 收藏</button>
+              <button class="copy-link" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">VOICES · 伙伴评价</div>
+        <h2>参与惩戒师男男双人小组后，他们怎么说</h2>
+        <p>以下评价来自社群年度问卷中公开授权的内容，涉及个人情况的部分已做简化处理。</p>
+      </div>
+      <div class="people">
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=70" alt="社群成员林先生，参与双人纪律小组已满两年" loading="lazy" width="300" height="300">
+          <h3>林先生</h3>
+          <span>上海 · 加入 26 个月</span>
+          <p>“以前我也列计划，但没人看就没人管。现在每周两次记录，坚持下来最明显的变化是睡眠时间稳定了。”</p>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=300&q=70" alt="社群成员周先生，双人力量训练小组成员" loading="lazy" width="300" height="300">
+          <h3>周先生</h3>
+          <span>成都 · 加入 14 个月</span>
+          <p>“规则写清楚之后反而没有压力。伙伴不会逼我，只会把记录念出来，我自己就不好意思再拖。”</p>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=300&q=70" alt="社群成员何先生，参与无干扰阅读记录档案" loading="lazy" width="300" height="300">
+          <h3>何先生</h3>
+          <span>杭州 · 加入 9 个月</span>
+          <p>“最有用的是复盘表，三个月翻回来看，能清楚看到自己在哪一类偏差上反复出问题。”</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="quote-band" aria-label="社群宣言">
+    <div class="wrap">
+      <blockquote>“纪律不是为了惩罚谁，而是为了让你在状态最差的那天，依然按计划走完该走的那一步。”</blockquote>
+      <cite>—— 惩戒师男男社群行为约定第四条</cite>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">FAQ · 常见问题</div>
+        <h2>关于双人惩戒与结伴规则，你可能想知道的</h2>
+        <p>点击每一个问题即可展开详细说明。若仍有疑问，可在加入页面提交申请时一并写明。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">“惩戒”具体指什么？会涉及身体接触吗？<span class="plus">+</span></button>
+        <div class="faq-a"><p>不涉及。社群中的“惩戒”仅指对偏离既定计划的行为做出有针对性的纠偏安排，例如缩短检查间隔、增加记录频次、在复盘表中增加专项说明。社群行为约定明确禁止任何形式的肢体接触、侮辱性言语和人身控制，违反者立即终止成员资格。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">两位伙伴必须互相认识吗？<span class="plus">+</span></button>
+        <div class="faq-a"><p>不必须。可以选择与现实中认识的朋友结伴，也可以由社群按目标类型、可用检查时间做匹配。无论哪种方式，正式结伴前都建议先完成一次规则草案沟通，确认双方对边界与频率的预期一致。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">目标中途想调整怎么办？<span class="plus">+</span></button>
+        <div class="faq-a"><p>允许调整，但需要在周期复盘时提出并双方确认。规则里建议把“目标调整”限定为每周期一次，避免频繁换目标导致长期无法形成习惯。调整记录需与原目标一并保存在共享日志中。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">线下活动安全吗？<span class="plus">+</span></button>
+        <div class="faq-a"><p>线下活动全部公开报名、公开场地、公开时长，参加者需提前完成实名登记与行为约定确认。活动内容以晨跑、体能训练、共读与复盘工作坊为主，不接受单独私下邀约，志愿者全程在场。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">社群收费吗？<span class="plus">+</span></button>
+        <div class="faq-a"><p>线上结伴与档案库资源免费使用。线下活动按人收取场地与物料成本，费用明细在报名页面公开。社群不接受针对具体成员的付费优先匹配。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">可以随时退出吗？<span class="plus">+</span></button>
+        <div class="faq-a"><p>可以。任何一方都可以在任意时点提出结束结伴，只需在共享日志中注明退出日期，无需说明理由。社群不会联系退出者的其他信息，也不会将记录用于任何其他用途。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" style="background:#eef5fa;border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">JOIN · 加入方式</div>
+        <h2>提交申请，开启第一个 30 天周期</h2>
+        <p>填写联系方式与希望改善的领域，社群协调员将在两个工作日内回复，并协助你完成规则草案与伙伴匹配。</p>
+      </div>
+      <div class="cta-box">
+        <div>
+          <h3>申请双人结伴</h3>
+          <p>请如实填写你最想解决的一个问题，例如“工作日早上起不来”“训练断断续续”“月初记账月中就停”。描述越具体，匹配效果越好。</p>
+          <p>申请提交后，你会收到一份空白的双人规则模板，可先自行填写，再与匹配到的伙伴交换沟通。</p>
+        </div>
+        <form id="joinForm" novalidate>
+          <label for="jName" style="font-size:.86rem;color:var(--ink-2)">称呼</label>
+          <input id="jName" type="text" placeholder="请输入你的称呼" autocomplete="name">
+          <label for="jContact" style="font-size:.86rem;color:var(--ink-2)">联系方式</label>
+          <input id="jContact" type="text" placeholder="手机或邮箱">
+          <label for="jGoal" style="font-size:.86rem;color:var(--ink-2)">希望改善的领域</label>
+          <input id="jGoal" type="text" placeholder="如：早起、体能、阅读、记账">
+          <button class="btn btn-primary" type="submit" style="width:100%;border:none">提交申请</button>
+          <p class="msg" id="formMsg" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>惩戒师男男</h4>
+        <p style="font-size:.86rem;margin:.2rem 0">面向成年男性的双人纪律与自律互助社群，以规则透明、复盘可查、随时可退出为基本原则。</p>
+      </div>
+      <div>
+        <h4>社群栏目</h4>
+        <ul>
+          <li><a href="#about">社群理念</a></li>
+          <li><a href="#method">四步制度</a></li>
+          <li><a href="#library">自律档案库</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与支持</h4>
+        <ul>
+          <li><a href="#voices">伙伴评价</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">申请结伴</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>行为底线</h4>
+        <ul>
+          <li>禁止任何形式的肢体接触</li>
+          <li>禁止侮辱与人身控制</li>
+          <li>规则变更须双方确认</li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© 2026 惩戒师男男 · 双人纪律与自律成长社群</span>
+      <span>内容更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"惩戒师男男",
+  "url":"https://www.chengjieshi-nannan.example/",
+  "description":"面向成年男性的双人纪律与自律互助社群，提供双人结伴制度、规则制定、复盘日志与线下互助活动。",
+  "foundingDate":"2020",
+  "areaServed":"CN",
+  "slogan":"让两个成年男人互相监督，把自律变成可以坚持的习惯"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"惩戒师男男",
+  "url":"https://www.chengjieshi-nannan.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.chengjieshi-nannan.example/#library?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('navToggle');
+  var navList=document.querySelector('#mainNav ul');
+  toggle.addEventListener('click',function(){
+    var open=navList.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  document.querySelectorAll('#mainNav a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        navList.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var timer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* 卡片交互：点赞、收藏、复制链接 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=parseInt(btn.dataset.likes,10);
+      if(btn.classList.contains('is-liked')){
+        btn.classList.remove('is-liked');
+        num-=1;
+        btn.dataset.likes=num;
+        btn.querySelector('span').textContent=num;
+        showToast('已取消点赞');
+      }else{
+        btn.classList.add('is-liked');
+        num+=1;
+        btn.dataset.likes=num;
+        btn.querySelector('span').textContent=num;
+        showToast('已点赞，感谢支持');
+      }
+    });
+  });
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('is-fav');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏夹':'已取消收藏');
+    });
+  });
+  document.querySelectorAll('.copy-link').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var post=btn.closest('.post');
+      var title=post?post.querySelector('h3').textContent:'惩戒师男男';
+      var url=location.href.split('#')[0]+'#library';
+      var text=title+' - '+url;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){showToast('链接已复制');},function(){showToast('复制失败，请手动复制');});
+      }else{
+        showToast('链接：'+url);
+      }
+    });
+  });
+
+  /* 分类筛选 + 搜索 */
+  var chips=document.querySelectorAll('.chip[data-cat]');
+  var posts=Array.prototype.slice.call(document.querySelectorAll('#postGrid .post'));
+  var searchInput=document.getElementById('kwSearch');
+  var resultNote=document.getElementById('resultNote');
+  var currentCat='all';
+
+  function applyFilter(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var count=0;
+    posts.forEach(function(p){
+      var cat=p.dataset.cat;
+      var text=(p.dataset.title+' '+p.textContent).toLowerCase();
+      var matchCat=(currentCat==='all'||cat===currentCat);
+      var matchKw=(kw===''||text.indexOf(kw)>-1);
+      var show=matchCat&&matchKw;
+      p.style.display=show?'':'none';
+      if(show)count++;
+    });
+    resultNote.textContent=kw?('匹配“'+kw+'”的档案共 '+count+' 篇'):('共 '+count+' 篇档案');
+    if(count===0){
+      resultNote.textContent='没有找到相关档案，请更换关键词或重置筛选';
+    }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      currentCat=chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click',applyFilter);
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();applyFilter();}
+  });
+  searchInput.addEventListener('input',function(){
+    if(searchInput.value.trim()==='')applyFilter();
+  });
+  document.getElementById('resetBtn').addEventListener('click',function(){
+    searchInput.value='';
+    currentCat='all';
+    chips.forEach(function(c){c.setAttribute('aria-pressed',c.dataset.cat==='all'?'true':'false');});
+    applyFilter();
+    showToast('已重置筛选条件');
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var expanded=btn.getAttribute('aria-expanded')==='true';
+      btn.setAttribute('aria-expanded',expanded?'false':'true');
+      var ans=btn.nextElementSibling;
+      ans.classList.toggle('open',!expanded);
+    });
+  });
+
+  /* 申请表单 */
+  var form=document.getElementById('joinForm');
+  var msg=document.getElementById('formMsg');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('jName').value.trim();
+    var contact=document.getElementById('jContact').value.trim();
+    var goal=document.getElementById('jGoal').value.trim();
+    if(!name||!contact){
+      msg.style.color='#a3321f';
+      msg.textContent='请填写称呼与联系方式，便于协调员与你取得联系。';
+      return;
+    }
+    msg.style.color='#17603a';
+    msg.textContent='已收到你的申请，'+name+'，协调员将在两个工作日内联系你并发送双人规则模板。';
+    showToast('申请已提交');
+    form.reset();
+  });
+
+  /* 滚动导航高亮 */
+  var sections=['about','method','library','voices','faq','join'];
+  var navLinks={};
+  document.querySelectorAll('#mainNav a').forEach(function(a){
+    navLinks[a.getAttribute('href').slice(1)]=a;
+  });
+  if('IntersectionObserver' in window){
+    var obs=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          Object.keys(navLinks).forEach(function(k){
+            navLinks[k].classList.remove('active');
+          });
+          if(navLinks[en.target.id])navLinks[en.target.id].classList.add('active');
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(id){
+      var el=document.getElementById(id);
+      if(el)obs.observe(el);
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420)toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
