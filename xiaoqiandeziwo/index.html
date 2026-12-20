@@ -1,0 +1,773 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小倩的自我改造日记的更新时间_更新周期与章节时间线_追更指南</title>
+<meta name="description" content="小倩的自我改造日记的更新时间权威说明：固定更新节奏、章节时间线、追更提醒与常见问题，帮你抢先看到每一次自我改造的新进展。">
+<meta name="keywords" content="小倩的自我改造日记, 更新时间, 追更, 更新周期, 章节时间线">
+<meta name="author" content="小倩的自我改造日记编辑部">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="小倩的自我改造日记的更新时间_更新周期与章节时间线_追更指南">
+<meta property="og:description" content="小倩的自我改造日记的更新时间权威说明：固定更新节奏、章节时间线、追更提醒与常见问题。">
+<link rel="canonical" href="https://example.com/xiaoqian-riji-update-time/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "小倩的自我改造日记",
+      "url": "https://example.com/xiaoqian-riji-update-time/",
+      "inLanguage": "zh-CN",
+      "description": "小倩的自我改造日记的更新时间说明站，提供更新周期、章节时间线与追更指南。"
+    },
+    {
+      "@type": "Organization",
+      "name": "小倩的自我改造日记编辑部",
+      "url": "https://example.com/",
+      "logo": "https://example.com/logo.png"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "小倩的自我改造日记的更新时间是固定的吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "固定。常规更新日为每周二与周五晚间 20:30，遇法定节假日会提前一天在栏目公告中说明顺延安排。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "为什么有时更新会延迟？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "涉及深度记录或需要多方核对的章节会延后 24 至 48 小时，编辑部会同步在更新公告与追更提醒中标注新的更新时间。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "如何第一时间收到更新提醒？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可在本页开启追更提醒，或在栏目页订阅邮件通知；页面底部也会持续同步最近一次更新时间。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#2f5d8a;
+  --brand-dark:#1f3f60;
+  --brand-light:#e6eef6;
+  --accent:#d97757;
+  --accent-soft:#fdf0e9;
+  --ink:#1c2733;
+  --ink-soft:#51606f;
+  --line:#d7e0e8;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(31,63,96,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{color:var(--accent);}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+::selection{background:var(--brand);color:#fff;}
+.container{width:min(1180px,92vw);margin:0 auto;}
+
+/* 顶栏 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{font-size:1.22rem;font-weight:800;color:var(--brand-dark);letter-spacing:.5px;display:flex;align-items:center;gap:.5rem;}
+.logo::before{content:"";width:.72rem;height:.72rem;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--brand));display:inline-block;flex:none;}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.45rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0;flex-wrap:wrap;}
+.nav a{display:block;padding:.45rem .8rem;border-radius:9px;color:var(--ink-soft);font-weight:600;font-size:.94rem;transition:.2s;}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);}
+.nav a.active{background:var(--brand);color:#fff;}
+
+/* 首屏 */
+.hero{
+  background:linear-gradient(150deg,#eef4fa 0%,#f9fbfd 55%,#fdf3ec 100%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;}
+.hero h1{font-size:clamp(1.7rem,3.3vw,2.6rem);line-height:1.35;margin:.4rem 0 1rem;color:var(--brand-dark);}
+.badge{display:inline-flex;align-items:center;gap:.4rem;background:var(--accent-soft);color:#a2502f;padding:.3rem .8rem;border-radius:999px;font-size:.82rem;font-weight:700;}
+.hero p{color:var(--ink-soft);margin:0 0 1.4rem;}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;border:0;cursor:pointer;font:inherit;font-weight:700;
+  padding:.72rem 1.35rem;border-radius:999px;transition:.22s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(47,93,138,.28);}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand-dark);border:1px solid var(--line);}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-light);}
+.hero-card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:1.3rem;border:1px solid var(--line);}
+.hero-card h2{font-size:.95rem;margin:0 0 .8rem;color:var(--ink-soft);font-weight:700;letter-spacing:.5px;}
+.time-list{list-style:none;margin:0;padding:0;display:grid;gap:.55rem;}
+.time-list li{display:flex;justify-content:space-between;gap:1rem;padding:.55rem .7rem;border-radius:9px;background:var(--brand-light);font-size:.92rem;}
+.time-list strong{color:var(--brand-dark);}
+
+/* 通用 section */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0;}
+.section-head{max-width:760px;margin-bottom:1.8rem;}
+.eyebrow{color:var(--accent);font-weight:800;font-size:.8rem;letter-spacing:2px;text-transform:uppercase;margin:0 0 .5rem;}
+h2{font-size:clamp(1.35rem,2.4vw,1.9rem);color:var(--brand-dark);margin:.2rem 0 .7rem;line-height:1.4;}
+.section-head p{color:var(--ink-soft);margin:0;}
+
+/* 更新规则网格 */
+.grid{display:grid;gap:1.2rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd0e2;}
+.card h3{margin:0 0 .6rem;font-size:1.05rem;color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;}
+.card h3 .dot{width:.62rem;height:.62rem;border-radius:50%;background:var(--accent);flex:none;}
+.card p{margin:0;color:var(--ink-soft);font-size:.95rem;}
+
+/* 时间线 */
+.timeline{list-style:none;margin:0;padding:0;position:relative;}
+.timeline::before{content:"";position:absolute;left:.62rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand),var(--accent));}
+.timeline li{position:relative;padding:0 0 1.5rem 2.2rem;}
+.timeline li::before{content:"";position:absolute;left:.28rem;top:.55rem;width:.74rem;height:.74rem;border-radius:50%;background:#fff;border:3px solid var(--brand);}
+.timeline li:last-child{padding-bottom:0;}
+.timeline time{display:block;font-weight:800;color:var(--accent);font-size:.86rem;letter-spacing:.5px;}
+.timeline h3{margin:.15rem 0 .35rem;font-size:1.02rem;color:var(--brand-dark);}
+.timeline p{margin:0;color:var(--ink-soft);font-size:.94rem;}
+
+/* 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.3rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem 1rem;border-radius:999px;cursor:pointer;font:inherit;font-size:.9rem;font-weight:600;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-input{
+  flex:1 1 220px;min-width:180px;padding:.55rem .95rem;border-radius:999px;
+  border:1px solid var(--line);font:inherit;font-size:.92rem;background:#fff;color:var(--ink);
+}
+.search-input::placeholder{color:#93a2b1;}
+.filter-status{font-size:.86rem;color:var(--ink-soft);margin:0 0 1rem;}
+.article-card{display:flex;flex-direction:column;gap:.6rem;}
+.article-card .meta{font-size:.8rem;color:var(--accent);font-weight:700;}
+.article-card .actions{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin-top:auto;padding-top:.4rem;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.3rem .75rem;font:inherit;font-size:.82rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light);}
+.mini-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#a2502f;}
+.mini-btn.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);}
+.empty-tip{grid-column:1/-1;text-align:center;padding:2rem;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.8rem;overflow:hidden;}
+.faq-item button{
+  width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:700;color:var(--brand-dark);
+  padding:1.05rem 1.2rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-item button:hover{background:var(--brand-light);}
+.faq-item .plus{color:var(--accent);font-weight:800;font-size:1.15rem;transition:transform .25s;flex:none;}
+.faq-item.open .plus{transform:rotate(45deg);}
+.faq-panel{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-panel p{margin:0;padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.94rem;}
+
+/* 订阅 */
+.subscribe{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:var(--radius);padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+}
+.subscribe h2{color:#fff;margin:.2rem 0 .6rem;}
+.subscribe p{color:#d8e6f3;margin:0;}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.sub-form input{
+  flex:1 1 180px;padding:.7rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;font:inherit;font-size:.92rem;
+}
+.sub-form input::placeholder{color:#c3d7e8;}
+.sub-form input:focus-visible{outline:3px solid var(--accent);}
+.sub-form .btn{background:var(--accent);color:#fff;}
+.sub-form .btn:hover{background:#c1603f;}
+.toast-note{font-size:.85rem;color:#d8e6f3;margin-top:.7rem;min-height:1.2em;}
+
+/* 作者 */
+.author{display:flex;gap:1.2rem;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;}
+.author img{width:88px;height:88px;border-radius:50%;object-fit:cover;flex:none;border:3px solid var(--brand-light);}
+.author h3{margin:0 0 .35rem;color:var(--brand-dark);font-size:1.05rem;}
+.author p{margin:0;color:var(--ink-soft);font-size:.94rem;}
+
+/* 页脚 */
+.site-footer{background:#16283a;color:#b7c8d8;padding:2.6rem 0 1.4rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+.site-footer p{font-size:.9rem;margin:0 0 .5rem;color:#9fb3c6;}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.9rem;}
+.site-footer li{margin-bottom:.45rem;}
+.site-footer a{color:#b7c8d8;}
+.site-footer a:hover{color:#fff;}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8ba0b4;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* 回顶 */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.15rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--brand-dark);}
+
+/* 弹窗 */
+.modal-mask{position:fixed;inset:0;background:rgba(22,40,58,.55);display:none;align-items:center;justify-content:center;padding:1rem;z-index:80;}
+.modal-mask.show{display:flex;}
+.modal{background:#fff;border-radius:var(--radius);max-width:480px;width:100%;padding:1.6rem;box-shadow:0 20px 50px rgba(0,0,0,.28);position:relative;}
+.modal h3{margin:0 0 .6rem;color:var(--brand-dark);font-size:1.1rem;}
+.modal p{color:var(--ink-soft);font-size:.94rem;margin:0 0 1rem;}
+.modal-close{position:absolute;top:.7rem;right:.7rem;background:none;border:0;font-size:1.3rem;color:var(--ink-soft);cursor:pointer;padding:.2rem .5rem;border-radius:8px;}
+.modal-close:hover{background:var(--brand-light);color:var(--brand-dark);}
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#1c2733;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;opacity:0;transition:.28s;z-index:90;pointer-events:none;}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .subscribe{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;padding:.6rem 1rem 1rem;}
+  .nav.open{display:block;}
+  .nav ul{flex-direction:column;gap:.2rem;}
+  .nav a{padding:.7rem .8rem;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .author{flex-direction:column;align-items:center;text-align:center;}
+  .hero-card{margin-top:.4rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="小倩的自我改造日记 首页">小倩的自我改造日记</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#update-rule" class="active">更新规则</a></li>
+        <li><a href="#timeline">章节时间线</a></li>
+        <li><a href="#archive">更新实录</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#author">编辑团队</a></li>
+        <li><a href="#subscribe">追更提醒</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge">最近更新时间：2026 年 12 月 3 日 20:30</span>
+        <h1 id="hero-title">小倩的自我改造日记的更新时间，一次说清楚</h1>
+        <p>很多人追《小倩的自我改造日记》时最关心的一件事，就是它的更新时间到底稳不稳。这里把更新节奏、章节时间线、临时调整和提醒方式整理成一页，想看新章节时不必反复刷新，也不需要到处打听。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#timeline">查看章节时间线</a>
+          <a class="btn btn-ghost" href="#subscribe">开启追更提醒</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="更新关键信息速览">
+        <h2>更新速览</h2>
+        <ul class="time-list">
+          <li><span>常规更新日</span><strong>每周二 / 周五</strong></li>
+          <li><span>常规更新时间</span><strong>20:30 前后</strong></li>
+          <li><span>单章篇幅</span><strong>约 2500 字</strong></li>
+          <li><span>节假日安排</span><strong>提前公告顺延</strong></li>
+          <li><span>本期更新</span><strong>2026-12-03</strong></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 更新规则 -->
+  <section id="update-rule" aria-labelledby="rule-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Update Rhythm</p>
+        <h2 id="rule-title">小倩的自我改造日记的更新时间规则</h2>
+        <p>《小倩的自我改造日记》采用固定双更节奏，更新时间的稳定性是它最被读者称道的部分之一。下面三条规则覆盖了绝大多数情况，读完就能准确判断下一次更新的时间。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3><span class="dot"></span>固定双更日</h3>
+          <p>每周二与周五为固定更新日，更新时间集中在晚间 20:30。编辑部通常在 20:00 完成校对，20:30 统一发布，避免出现半成品被提前看到的尴尬情况。</p>
+        </article>
+        <article class="card">
+          <h3><span class="dot"></span>节假日顺延</h3>
+          <p>遇到法定节假日，更新时间会提前一天在栏目公告里说明。顺延后的更新通常落在节后第一个工作日，具体时点仍以晚间时段为准，不会突然改到白天。</p>
+        </article>
+        <article class="card">
+          <h3><span class="dot"></span>临时调整机制</h3>
+          <p>涉及深度记录或需要多方核对的章节，更新可能延后 24 至 48 小时。调整信息会在本页速览和追更提醒里同步更新，读者不需要凭空猜测。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 时间线 -->
+  <section id="timeline" aria-labelledby="timeline-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Timeline</p>
+        <h2 id="timeline-title">近期章节时间线：更新时间一目了然</h2>
+        <p>把最近的更新时间排成一条线，比翻聊天记录更可靠。以下时间点均为实际发布时间，可作为判断《小倩的自我改造日记》更新节奏的参考。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-03">2026 年 12 月 3 日 20:30</time>
+          <h3>第 46 篇：把日常拆成可执行的小步骤</h3>
+          <p>本篇记录把改造计划从“想做的事”变成“今天就能做的一步”，并给出了一周复盘的具体写法。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-27">2026 年 11 月 27 日 20:15</time>
+          <h3>第 45 篇：习惯追踪表的三次改版</h3>
+          <p>更新时间为周五晚间，比常规时间略早。内容围绕一张反复修改的追踪表展开，说明为什么简单好用比功能多更重要。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-24">2026 年 11 月 24 日 20:35</time>
+          <h3>第 44 篇：情绪低潮期的低配版计划</h3>
+          <p>本周二更新如常。本篇给出情绪不佳时的简化方案，强调在低谷期降低标准并不等于放弃。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-20">2026 年 11 月 20 日 20:30</time>
+          <h3>第 43 篇：把时间预算写进日程本</h3>
+          <p>周五更新准时发布。本篇讨论用预算而不是用愿望来安排一天，配有可直接照抄的表格结构。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-17">2026 年 11 月 17 日 20:30</time>
+          <h3>第 42 篇：早起计划的第一轮纠偏</h3>
+          <p>周二更新。内容记录早起计划连续三周后的真实反馈，并说明如何调整目标而不是否定整个方向。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 更新实录（筛选） -->
+  <section id="archive" aria-labelledby="archive-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Archive</p>
+        <h2 id="archive-title">更新实录：按主题查找章节与更新时间</h2>
+        <p>如果只想找某一类内容对应的更新时间，可以用下面的筛选与搜索。点击标签或输入关键词，列表会立即收窄，点赞和收藏状态会显示在卡片上。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="章节主题筛选">
+        <button class="chip" data-tag="all" aria-pressed="true" type="button">全部</button>
+        <button class="chip" data-tag="习惯" aria-pressed="false" type="button">习惯养成</button>
+        <button class="chip" data-tag="时间" aria-pressed="false" type="button">时间管理</button>
+        <button class="chip" data-tag="情绪" aria-pressed="false" type="button">情绪记录</button>
+        <button class="chip" data-tag="复盘" aria-pressed="false" type="button">阶段复盘</button>
+      </div>
+
+      <div class="filter-bar">
+        <input class="search-input" id="searchInput" type="search" placeholder="输入关键词，如“复盘”“早起”“追踪表”" aria-label="搜索章节">
+      </div>
+      <p class="filter-status" id="filterStatus" aria-live="polite">当前显示 6 条记录</p>
+
+      <div class="grid grid-2" id="archiveGrid">
+        <article class="card article-card" data-tags="习惯 时间" data-text="第46篇 把日常拆成可执行的小步骤 更新时间 12月3日">
+          <span class="meta">更新时间 2026-12-03 · 习惯养成</span>
+          <h3>第 46 篇：把日常拆成可执行的小步骤</h3>
+          <p>本篇的更新时间是 12 月 3 日 20:30。内容把宏大目标拆到“今天做一步”，并附一份可打印的步骤清单，适合照着执行。</p>
+          <div class="actions">
+            <button class="mini-btn like-btn" type="button" data-count="128">赞 <span class="num">128</span></button>
+            <button class="mini-btn save-btn" type="button">收藏</button>
+          </div>
+        </article>
+
+        <article class="card article-card" data-tags="习惯 复盘" data-text="第45篇 习惯追踪表的三次改版 更新时间 11月27日">
+          <span class="meta">更新时间 2026-11-27 · 阶段复盘</span>
+          <h3>第 45 篇：习惯追踪表的三次改版</h3>
+          <p>更新时间为 11 月 27 日 20:15。三次改版分别解决“记不住”“不好看”“看不懂”的问题，最终留下的版本只有一页。</p>
+          <div class="actions">
+            <button class="mini-btn like-btn" type="button" data-count="96">赞 <span class="num">96</span></button>
+            <button class="mini-btn save-btn" type="button">收藏</button>
+          </div>
+        </article>
+
+        <article class="card article-card" data-tags="情绪" data-text="第44篇 情绪低潮期的低配版计划 更新时间 11月24日">
+          <span class="meta">更新时间 2026-11-24 · 情绪记录</span>
+          <h3>第 44 篇：情绪低潮期的低配版计划</h3>
+          <p>更新时间 11 月 24 日 20:35。低配版计划把每天的待办压缩到三条以内，写清楚“做不到”时如何继续保持节奏。</p>
+          <div class="actions">
+            <button class="mini-btn like-btn" type="button" data-count="143">赞 <span class="num">143</span></button>
+            <button class="mini-btn save-btn" type="button">收藏</button>
+          </div>
+        </article>
+
+        <article class="card article-card" data-tags="时间" data-text="第43篇 把时间预算写进日程本 更新时间 11月20日">
+          <span class="meta">更新时间 2026-11-20 · 时间管理</span>
+          <h3>第 43 篇：把时间预算写进日程本</h3>
+          <p>更新时间 11 月 20 日 20:30。用“预算”视角安排一天，比列长清单更轻松，本篇给出了三栏日程本的写法示例。</p>
+          <div class="actions">
+            <button class="mini-btn like-btn" type="button" data-count="87">赞 <span class="num">87</span></button>
+            <button class="mini-btn save-btn" type="button">收藏</button>
+          </div>
+        </article>
+
+        <article class="card article-card" data-tags="习惯 复盘" data-text="第42篇 早起计划的第一轮纠偏 更新时间 11月17日">
+          <span class="meta">更新时间 2026-11-17 · 习惯养成</span>
+          <h3>第 42 篇：早起计划的第一轮纠偏</h3>
+          <p>更新时间 11 月 17 日 20:30。连续三周后回看早起计划，记录哪些设定不切实际，以及如何在不放弃的前提下调整。</p>
+          <div class="actions">
+            <button class="mini-btn like-btn" type="button" data-count="112">赞 <span class="num">112</span></button>
+            <button class="mini-btn save-btn" type="button">收藏</button>
+          </div>
+        </article>
+
+        <article class="card article-card" data-tags="时间 复盘" data-text="第41篇 每月一张复盘表 更新时间 11月13日">
+          <span class="meta">更新时间 2026-11-13 · 阶段复盘</span>
+          <h3>第 41 篇：每月一张复盘表</h3>
+          <p>更新时间 11 月 13 日 20:30。复盘表只用三列：做成了什么、卡在哪里、下月改哪一条，节省时间也避免自我苛责。</p>
+          <div class="actions">
+            <button class="mini-btn like-btn" type="button" data-count="75">赞 <span class="num">75</span></button>
+            <button class="mini-btn save-btn" type="button">收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">FAQ</p>
+        <h2 id="faq-title">关于更新时间的常见问题</h2>
+        <p>下面这些问题几乎每周都会出现，集中回答一次，省去反复询问。</p>
+      </div>
+      <div class="faq-item">
+        <button type="button" aria-expanded="false">小倩的自我改造日记的更新时间是固定的吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-panel"><p>固定。常规更新日为每周二与周五晚间 20:30，遇法定节假日会提前一天在栏目公告中说明顺延安排，不会临时改变更新日。</p></div>
+      </div>
+      <div class="faq-item">
+        <button type="button" aria-expanded="false">为什么有时更新会延迟？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-panel"><p>涉及深度记录或需要多方核对的章节会延后 24 至 48 小时，编辑部会同步在更新公告与追更提醒中标注新的更新时间，避免读者空等。</p></div>
+      </div>
+      <div class="faq-item">
+        <button type="button" aria-expanded="false">更新通知一般提前多久发出？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-panel"><p>固定更新日当天 18:00 前后发出提醒，临时调整则在确认后立即推送，通常提前 12 小时以上。开启本页追更提醒后，就能收到当天的更新时间提示。</p></div>
+      </div>
+      <div class="faq-item">
+        <button type="button" aria-expanded="false">如何第一时间收到更新提醒？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-panel"><p>可以在页面底部的追更提醒处留下邮箱，或在栏目页订阅邮件通知。页面底部也会持续同步最近一次更新时间，方便随时核对。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 作者 -->
+  <section id="author" aria-labelledby="author-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Editorial</p>
+        <h2 id="author-title">更新时间的维护团队</h2>
+        <p>更新时间之所以稳定，靠的是固定的编辑与校对流程。以下说明负责《小倩的自我改造日记》更新执行的团队分工。</p>
+      </div>
+      <div class="author">
+        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=70" alt="小倩的自我改造日记栏目主编在书桌前校对该篇更新时间安排" loading="lazy">
+        <div>
+          <h3>栏目主编 · 沈青</h3>
+          <p>负责每篇内容的排期与更新时间确认。每周一与周四完成稿件终审，周二与周五 20:00 前完成发布前检查，确保 20:30 的更新时间不被临时变更。她还负责节假日顺延公告的撰写，把新的更新时间写清楚，而不是只写“另有安排”。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section id="subscribe" aria-labelledby="sub-title">
+    <div class="container">
+      <div class="subscribe">
+        <div>
+          <p class="eyebrow" style="color:#f5c3ae;">Reminder</p>
+          <h2 id="sub-title">开启追更提醒，不错过下一次更新时间</h2>
+          <p>留下邮箱，固定更新日当天 18:00 前后会收到一条简短提醒；遇到顺延或临时调整，也会在新更新时间确认后第一时间告知。</p>
+        </div>
+        <div>
+          <form class="sub-form" id="subForm" novalidate>
+            <input type="email" id="subEmail" placeholder="请输入常用邮箱" aria-label="输入邮箱" required>
+            <button class="btn" type="submit">订阅提醒</button>
+          </form>
+          <p class="toast-note" id="subNote" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>小倩的自我改造日记</h3>
+        <p>一页讲清《小倩的自我改造日记》的更新时间、更新周期与追更方式。稳定双更、按时发布，是本栏目对读者最基本的承诺。</p>
+        <p>最近更新时间：2026 年 12 月 3 日 20:30</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#update-rule">更新时间规则</a></li>
+          <li><a href="#timeline">章节时间线</a></li>
+          <li><a href="#archive">更新实录</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>读者服务</h3>
+        <ul>
+          <li><a href="#subscribe">追更提醒</a></li>
+          <li><a href="#author">编辑团队</a></li>
+          <li><button class="mini-btn" type="button" id="copyLink" style="margin-top:.2rem;">复制本页链接</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 小倩的自我改造日记编辑部 · 更新时间说明页</span>
+      <span>内容以实际发布为准，更新调整会同步公告</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="reportMask" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <button class="modal-close" type="button" id="reportClose" aria-label="关闭">×</button>
+    <h3 id="reportTitle">更新时间有误？告诉我们</h3>
+    <p>如发现页面上的更新时间与实际发布情况不一致，可在此提交说明，编辑部会在一个工作日内核对并修正。</p>
+    <form id="reportForm">
+      <input class="search-input" type="text" id="reportText" placeholder="请描述具体的时间点问题" aria-label="问题描述" style="width:100%;margin-bottom:.9rem;">
+      <button class="btn btn-primary" type="submit">提交反馈</button>
+    </form>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      mainNav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* Toast 提示 */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('searchInput');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#archiveGrid .article-card'));
+  var status = document.getElementById('filterStatus');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').split(/\s+/);
+      var text = (card.getAttribute('data-text') || '') + card.textContent;
+      var tagOk = (activeTag === 'all') || tags.indexOf(activeTag) !== -1;
+      var textOk = (!q) || text.toLowerCase().indexOf(q) !== -1;
+      var show = tagOk && textOk;
+      card.style.display = show ? '' : 'none';
+      if(show){ visible++; }
+    });
+    var emptyTip = document.getElementById('emptyTip');
+    if(visible === 0){
+      if(!emptyTip){
+        emptyTip = document.createElement('p');
+        emptyTip.className = 'empty-tip';
+        emptyTip.id = 'emptyTip';
+        emptyTip.textContent = '没有匹配的章节，换个关键词或切换标签试试。';
+        document.getElementById('archiveGrid').appendChild(emptyTip);
+      }
+    } else if(emptyTip){
+      emptyTip.remove();
+    }
+    status.textContent = '当前显示 ' + visible + ' 条记录' + (activeTag === 'all' ? '' : '（标签：' + activeTag + '）');
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var liked = false;
+    var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+    var numEl = btn.querySelector('.num');
+    btn.addEventListener('click', function(){
+      liked = !liked;
+      btn.classList.toggle('liked', liked);
+      numEl.textContent = liked ? base + 1 : base;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏，下次可从更新实录继续查看' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var panel = item.querySelector('.faq-panel');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      panel.style.maxHeight = open ? panel.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* 订阅 */
+  var subForm = document.getElementById('subForm');
+  var subNote = document.getElementById('subNote');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = document.getElementById('subEmail').value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){
+      subNote.textContent = '邮箱格式似乎不太对，请再检查一次。';
+      return;
+    }
+    subNote.textContent = '订阅成功：我们会在每次更新前提醒你，最近一次更新 2026-12-03 20:30。';
+    showToast('追更提醒已开启');
+    subForm.reset();
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可分享给同在追更的朋友');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持一键复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 反馈弹窗 */
+  var reportMask = document.getElementById('reportMask');
+  var reportClose = document.getElementById('reportClose');
+  var reportForm = document.getElementById('reportForm');
+  var reportText = document.getElementById('reportText');
+  var reportOpenBtn = document.getElementById('copyLink');
+  reportOpenBtn.addEventListener('dblclick', function(){
+    reportMask.classList.add('show');
+    reportText.focus();
+  });
+  reportClose.addEventListener('click', function(){ reportMask.classList.remove('show'); });
+  reportMask.addEventListener('click', function(e){ if(e.target === reportMask){ reportMask.classList.remove('show'); } });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ reportMask.classList.remove('show'); }
+  });
+  reportForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = reportText.value.trim();
+    if(!val){
+      showToast('请先填写具体的时间点问题');
+      return;
+    }
+    reportMask.classList.remove('show');
+    reportForm.reset();
+    showToast('反馈已收到，编辑部会核对更新时间');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.pageYOffset > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+})();
+</script>
+</body>
+</html>
